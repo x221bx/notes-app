@@ -1,0 +1,213 @@
+/* Theme Variables */
+:root {
+    /* Light Theme */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --text-primary: #2d3436;
+    --text-secondary: #636e72;
+    --card-bg: #ffffff;
+    --card-border: rgba(0, 0, 0, 0.125);
+    --input-bg: #ffffff;
+    --input-border: #ced4da;
+    --input-focus-border: #86b7fe;
+    --input-focus-shadow: rgba(13, 110, 253, 0.25);
+    --btn-primary: #0d6efd;
+    --btn-primary-hover: #0b5ed7;
+    --badge-bg: #e9ecef;
+    --badge-text: #495057;
+    --card-shadow: rgba(0, 0, 0, 0.05);
+    --divider: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+    /* Dark Theme - Professional & Refined */
+    --bg-primary: #0f172a;
+    /* Slate 900 */
+    --bg-secondary: #1e293b;
+    /* Slate 800 */
+    --text-primary: #f1f5f9;
+    /* Slate 100 */
+    --text-secondary: #94a3b8;
+    /* Slate 400 */
+    --card-bg: #1e293b;
+    /* Slate 800 */
+    --card-border: #334155;
+    /* Slate 700 */
+    --input-bg: #0f172a;
+    /* Slate 900 */
+    --input-border: #334155;
+    /* Slate 700 */
+    --input-focus-border: #3b82f6;
+    /* Blue 500 */
+    --input-focus-shadow: rgba(59, 130, 246, 0.25);
+    --btn-primary: #3b82f6;
+    /* Blue 500 */
+    --btn-primary-hover: #2563eb;
+    /* Blue 600 */
+    --badge-bg: #334155;
+    /* Slate 700 */
+    --badge-text: #e2e8f0;
+    /* Slate 200 */
+    --card-shadow: rgba(0, 0, 0, 0.3);
+    --divider: rgba(255, 255, 255, 0.1);
+}
+
+/* Global Styles */
+body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Card Styles */
+.card {
+    background: var(--card-bg);
+    border-color: var(--card-border);
+    box-shadow: 0 2px 4px var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    color: var(--text-primary);
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px var(--card-shadow);
+}
+
+.header-theme-toggle {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+/* Form Controls */
+.form-control,
+.form-select {
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+    transition: all 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--input-bg);
+    border-color: var(--input-focus-border);
+    box-shadow: 0 0 0 0.25rem var(--input-focus-shadow);
+    color: var(--text-primary);
+}
+
+/* Button Styles */
+.btn {
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--btn-primary);
+    border-color: var(--btn-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--btn-primary-hover);
+    border-color: var(--btn-primary-hover);
+}
+
+.btn-outline-primary {
+    color: var(--btn-primary);
+    border-color: var(--btn-primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--btn-primary);
+    border-color: var(--btn-primary);
+}
+
+/* Badge Styles */
+.badge {
+    transition: all 0.2s ease;
+}
+
+.badge.bg-light {
+    background-color: var(--badge-bg) !important;
+    color: var(--badge-text);
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.card .badge {
+    font-size: 0.7rem;
+    margin-right: 0.4rem;
+    margin-bottom: 0.4rem;
+}
+
+/* Text & Links */
+.text-muted {
+    color: var(--text-secondary) !important;
+}
+
+hr {
+    border-color: var(--divider);
+    margin: 1.5rem 0;
+}
+
+/* Search Input Special Styling */
+input[aria-label="search-notes"] {
+    border-radius: 20px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-color: var(--input-border);
+}
+
+/* Pin Button Styling */
+.btn-warning {
+    background-color: #fbbf24;
+    border-color: #f59e0b;
+    color: #000;
+}
+
+.btn-warning:hover {
+    background-color: #f59e0b;
+    border-color: #d97706;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .header-theme-toggle {
+        display: none;
+    }
+
+    .card {
+        margin-bottom: 1rem;
+    }
+
+    input[aria-label="search-notes"] {
+        width: 100% !important;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Card Content Improvements */
+.card-title {
+    color: var(--text-primary);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.card-text {
+    color: var(--text-secondary);
+    margin-bottom: 1.25rem;
+    line-height: 1.5;
+}
+
+/* Animation Effects */
+.card,
+.btn,
+.form-control,
+.badge {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Focus States */
+.btn:focus,
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem var(--input-focus-shadow);
+}

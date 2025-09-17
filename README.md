@@ -5,7 +5,6 @@ Simple React Notes App with add, edit, delete and localStorage persistence.
 Quick start (PowerShell):
 
 ```powershell
-cd "d:\course\ITI\Ahmed zain Ahmed\Ai\notes-app"
 npm install
 npm start
 ```
